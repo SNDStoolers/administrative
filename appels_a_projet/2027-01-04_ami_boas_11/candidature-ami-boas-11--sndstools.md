@@ -180,7 +180,7 @@ Jusqu'ici, sndsTools a avancé grâce à l'engagement personnel de ses contribut
 **Actions prévues** :
 
 1. **Accueil des nouveaux contributeurs** : tickets étiquetés « bonne première contribution », mentorat en binôme pour une première pull request, guide de contribution enrichi (vidéo, pas-à-pas), environnement de développement prêt à l'emploi grâce aux données synthétiques.
-2. **Sprints de développement** : 4 sprints d'une journée par an, en présentiel tournant (Paris, Lille) et en hybride, dont un adossé à EMOIS. Chaque sprint vise un champ précis : HAD, CCAM, biologie, etc. **[Demande à la PDS : salles à PariSanté Campus.]**
+2. **Sprints de développement** : 4 sprints d'une journée par an, en présentiel tournant (Paris, Lille) et en hybride, dont un adossé à EMOIS. Chaque sprint vise un champ précis : HAD, CCAM, biologie, etc.
 3. **Formations** : 2 sessions par an « prise en main de sndsTools », ouvertes et enregistrées, avec des supports réutilisables par les institutions (Cnam, URC, écoles doctorales). Les supports s'appuient sur la base synthétique et peuvent donc servir sans habilitation SNDS.
 4. **Canaux d'échange** : liste de diffusion (sndstools@inria.fr), tickets GitHub, catégorie dédiée sur le forum d'entraide de la PDS, point mensuel ouvert en visio.
 5. **Gouvernance élargie** : évolution de la gouvernance actuelle (contributeurs et contributeurs principaux) vers un **comité de pilotage** réunissant un représentant de chaque partenaire, avec des postes ouverts aux nouvelles institutions. Feuille de route publique, revue tous les six mois.
