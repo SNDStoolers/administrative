@@ -1,7 +1,7 @@
 **Candidature AMI BOAS #11 — sndsTools : une boîte à outils communautaire, ouverte et multi-plateformes pour exploiter la base principale du SNDS**
 
-> **Statut : brouillon v0 (2026-12-03).** Clôture de la relève : **4 janvier 2027 à 12h00**. Dépôt sur demarche.numerique.gouv.fr (formulaire `appel-a-manifestation-d-interet-boas11`).
-> Structure calquée sur le formulaire de la vague 8 (dossier n° 23510312, déposé par la HAS le 23/04/2025) et sur les critères du cahier des charges de l'édition 11.
+- Clôture : **4 janvier 2027 à 12h00**.
+- Dépôt sur demarche.numerique.gouv.fr (formulaire `appel-a-manifestation-d-interet-boas11`). [TODO qui dépose]
 
 ***
 
@@ -53,7 +53,7 @@ Le GHICL regroupe l'hôpital Saint Philibert (Lomme), l'hôpital Saint Vincent d
 
 * **Apport** :
   * Le **Département d'information médicale (DIM)** apporte l'expertise du codage PMSI au quotidien : règles de codage, groupage, pièges connus des RSA. C'est essentiel pour valider les fonctions d'extraction PMSI (MCO, SMR, HAD) et documenter les filtres qualité.
-  * Le **service de cardiologie** apporte un cas d'usage clinique concret et le regard d'un clinicien utilisateur. (cf. 3.2.4).
+  * Le **service de cardiologie** apporte un cas d'usage clinique concret, le repérage des patients atteints de fibrillation atriale (cf. 3.2.4), et le regard d'un clinicien utilisateur.
   * C'est **le premier établissement de santé hors CHU** à rejoindre le projet.
 
 #### **CREST (ENSAE, Institut Polytechnique de Paris)**
@@ -64,7 +64,7 @@ Le CREST est un laboratoire de recherche en économie, statistique, sociologie e
 
 #### **Université Paris Dauphine-PSL — LEDa / Institut Santé Numérique en Société (ISNS)**
 
-* **Apport** : le **projet Easy-SNDS** ([gitlab.com/easy_snds](https://gitlab.com/easy_snds)) construit un schéma de données simplifié et partagé du SNDS, accompagné de fiches et de codes simplifiés, pour les chercheurs en sciences sociales. Il a été développé dans le cadre du PEPR SaNSo par Mathilde Godard (coordination), Cécile Charles et Raphaël Fourchault. Ses codes sont publiés en open source : un ETL en SAS et un échantillon. **Easy-SNDS est financé par ailleurs (PEPR SaNSo). L'AMI BOAS ne finance pas ce travail.** La participation de l'équipe Dauphine à sndsTools (convergence des conventions, retours des sciences sociales) est un apport en nature, hors du budget demandé. Il apporte aussi les besoins des économistes de la santé (indemnités journalières, arrêts de travail, appariements comme SHARE). L'objectif commun est de **faire converger les deux démarches** plutôt que de maintenir deux outils parallèles (cf. 3.1.3).
+* **Apport** : le **projet Easy-SNDS** ([gitlab.com/easy_snds](https://gitlab.com/easy_snds)) construit un schéma de données simplifié et partagé du SNDS, accompagné de fiches et de codes simplifiés, pour les chercheurs en sciences sociales. Il a été développé dans le cadre du PEPR SaNSo par Mathilde Godard (coordination), Cécile Charles et Raphaël Fourchault. Ses codes sont publiés en open source : un ETL en SAS et un échantillon. **Easy-SNDS est financé par ailleurs (PEPR SaNSo). L'AMI BOAS ne finance pas ce travail.** La participation de l'équipe Dauphine à sndsTools (convergence des conventions, retours des sciences sociales) est un apport en nature, hors du budget demandé. Il apporte aussi les besoins des chercheurs en sciences sociales et en économie de la santé. L'objectif commun est de **faire converger les deux démarches** plutôt que de maintenir deux outils parallèles (cf. 3.1.3).
 
 #### **Insee — Institut national de la statistique et des études économiques**
 
@@ -81,7 +81,7 @@ L'Insee développe et promeut l'open source dans la statistique publique (SSP Cl
 | **DOUTRELIGNE Matthieu** | Statisticien-économiste | Insee | Mainteneur principal du paquet, embarquement des personnes recrutées et conseil technique, revue de code, publication des versions, animation des sprints | Expert du SNDS (DCIR, PMSI) et de R/Python, contributeur à Scalpel, créateur du dictionnaire interactif des variables du SNDS, auteur du rapport HAS sur les entrepôts de données de santé hospitaliers (EDSH), études SNDS à la HAS (accès précoces) |  |
 | **MENET Aymeric** | Cardiologue rythmologue, MCU-PH | GHICL — Hôpital Saint Philibert (Lomme), Université Catholique de Lille (laboratoire ETHICS) | Cas d'usage clinique cardiologie, validation clinique des extractions | Rythmologie interventionnelle (ablation de la fibrillation atriale, resynchronisation cardiaque), IA et ECG en médecine générale, pédagogie médicale (Uness Cardiologie) |  |
 | **ROUSSELET Louis** | Médecin de santé publique, praticien hospitalier, responsable du DIM | GHICL — Département d'information médicale | Validation des fonctions PMSI, documentation des règles de codage et des filtres qualité | Information médicale et codage PMSI, santé publique (Université de Lille, Institut Pasteur de Lille), automatisation du codage |  |
-| **YOUSSFI Younès** | Chercheur associé (PhD CREST / IP Paris, 2023) | CREST | Méthodes statistiques, portage multi-plateformes (CASD), cas d'usage cardiovasculaire | Statistique bayésienne, séries temporelles de dossiers de santé, inférence causale, traitement massif du SNDS (thèse sur la prédiction de la mort subite avec l'Inserm U970, sur le CASD) |  |
+| **YOUSSFI Younès** | Chercheur affilié au CREST | CREST (ENSAE, IP Paris) | Méthodes statistiques, portage multi-plateformes (CASD), cas d'usage cardiovasculaire | Statistique bayésienne, séries temporelles de dossiers de santé, inférence causale, traitement massif du SNDS (thèse sur la prédiction de la mort subite avec l'Inserm U970, sur le CASD) |  |
 | **GODARD Mathilde** | Chargée de recherche CNRS, directrice adjointe de l'axe « Valeur » de l'ISNS | Université Paris Dauphine-PSL — LEDa / ISNS | Convergence avec Easy-SNDS, besoins des sciences sociales et de l'économie de la santé | Microéconomie appliquée (santé, emploi, retraite), coordinatrice du projet Easy-SNDS (schéma relationnel simplifié et partagé du SNDS), responsable du cours « Big Data et santé » à Dauphine, co-organisatrice du séminaire Santé & Big Data |  |
 | **À recruter** | **Product owner** (profil « métier SNDS ») | Inria — Soda | Recueil et priorisation des besoins des utilisateurs, feuille de route, animation de la communauté (sprints, formations, comité de pilotage), documentation métier et tutoriels, lien avec le ReDSiam, la Cnam et la PDS | Expérience d'études sur la base principale du SNDS (épidémiologie, statistique), connaissance des utilisateurs, communication, gestion de projet open source | 0,5 ETP × 15 mois |
 | **À recruter** | **Développeur·se R** (ingénieur·e de recherche) | Inria — Soda | Développement des nouvelles fonctions, tests et intégration continue, portage multi-plateformes (Cnam, PDS, CASD), revue de code, accueil technique des nouveaux contributeurs | R (dplyr/dbplyr, tests, paquets), SQL, Spark/sparklyr appréciés, git/GitHub ; une connaissance du SNDS est un plus | 1 ETP × 15 mois |
@@ -145,7 +145,7 @@ La base principale du SNDS couvre 99 % de la population, soit environ 68 million
 | --- | --- | --- | --- | --- |
 | Outils_SNDS | Drugs-Safe-R (Bordeaux) | SAS | Riche et actif, mais en SAS uniquement | Source de règles métier à porter en R (contact établi) |
 | Scalpel | Cnam / École polytechnique | Scala/Spark | Non maintenu, dépend d'une infrastructure dédiée | Inspiration pour le format « table d'événements de soins » |
-| pysnds | Aix-Marseille Université | Python/SQL | Fonctions de base, non maintenu | Échanges possibles sur le portage Spark |
+| pysnds | Aix-Marseille Université | Python/SQL | Fonctions de base, non maintenu | — |
 | sndskit | Epiconcept | R | Ponctuel, non maintenu | — |
 | Algorithmes de la bibliothèque BOAS | Lauréats des éditions précédentes | Variable | Chaque algorithme est spécifique à une pathologie ou à une question, avec son propre code d'extraction : un nouvel outil à prendre en main à chaque fois, au lieu d'un outil unifié | sndsTools peut servir de socle d'extraction commun pour les réimplémenter |
 | Cartographie des pathologies | Cnam (BOAS) | R | Algorithmes de repérage, pas d'outil d'extraction générique | Ticket ouvert pour exploiter les tops pré-calculés |
@@ -184,7 +184,7 @@ Jusqu'ici, sndsTools a avancé grâce à l'engagement personnel de ses contribut
 3. **Formations** : 2 sessions par an « prise en main de sndsTools », ouvertes et enregistrées, avec des supports réutilisables par les institutions (Cnam, URC, écoles doctorales). Les supports s'appuient sur la base synthétique et peuvent donc servir sans habilitation SNDS.
 4. **Canaux d'échange** : liste de diffusion (sndstools@inria.fr), tickets GitHub, catégorie dédiée sur le forum d'entraide de la PDS, point mensuel ouvert en visio.
 5. **Gouvernance élargie** : évolution de la gouvernance actuelle (contributeurs et contributeurs principaux) vers un **comité de pilotage** réunissant un représentant de chaque partenaire, avec des postes ouverts aux nouvelles institutions. Feuille de route publique, revue tous les six mois.
-6. **Convergence des initiatives** : ateliers de travail avec Easy-SNDS, Drugs-Safe-R et pysnds pour harmoniser les conventions (noms de variables de sortie, format d'événements de soins) et éviter de dupliquer le travail.
+6. **Convergence des initiatives** : ateliers de travail avec Easy-SNDS et Drugs-Safe-R pour harmoniser les conventions (noms de variables de sortie, format d'événements de soins) et éviter de dupliquer le travail.
 7. **Lien avec le ReDSiam** : proposer au réseau sndsTools comme cible d'implémentation de référence pour les algorithmes de repérage qu'il a évalués.
 8. **Valorisation** : article logiciel (JOSS ou revue de santé publique), communications à EMOIS, EPICLIN, aux meetups SNDS et à useR!/Rencontres R.
 
@@ -213,10 +213,12 @@ Jusqu'ici, sndsTools a avancé grâce à l'engagement personnel de ses contribut
 
 1. **Neurologie (ICM)** : incidence et prévalence de la maladie de Parkinson, de la sclérose en plaques et de la SLA, et marqueurs précoces de la maladie d'Alzheimer.
 2. **AVC et trajectoires de soins (Inria Soda)** : constitution de cohortes AVC, puis extraction standardisée des séquences de soins en amont des modèles de trajectoires.
-3. **Cardiologie (GHICL)** : **[À PRÉCISER — ex. repérage des patients avec fibrillation atriale, suivi après ablation ou implantation, comparaison avec les données hospitalières du DIM]**.
+3. **Cardiologie (GHICL)** : repérage de la fibrillation atriale (ALD, diagnostics et actes hospitaliers d'ablation ou de cardioversion, traitements), en portant dans sndsTools l'algorithme SAS existant du GHICL.
 4. **Mort subite et risque cardiovasculaire (CREST)** : étude cas-témoins sur 10 ans d'historique, portage sur le CASD.
-5. **Économie de la santé (Dauphine)** : arrêts de travail et indemnités journalières, effets des chocs d'emploi sur la santé mentale, appariements (SHARE).
-6. **Statistique publique (Insee, Drees, Dares)** : indicateurs de recours aux soins, santé des étudiants, déterminants des arrêts de travail.
+5. **Économie de la santé (Dauphine)** : besoins des chercheurs en sciences sociales, en convergence avec le schéma simplifié Easy-SNDS.
+6. **Statistique publique (Insee, avec la Drees)** : déterminants de la hausse de long terme des indemnités journalières (recours aux arrêts, traitements psychotropes chroniques, entreprise employeuse) ; effet de l'exposition aux produits phytosanitaires sur la santé des ménages agricoles (ALD, séjours hospitaliers, causes de décès), en premier lieu sur la santé des nouveau-nés.
+
+**Objectif fédérateur** : à la fin du projet, chacun de ces six cas d'usage, issus de disciplines variées (neurologie, cardiologie, épidémiologie, statistique, économie), doit pouvoir construire sa base d'étude préparatoire avec un script qui n'utilise que des briques de sndsTools. Ces scripts, publiés dans la documentation, serviront à la fois de tests d'intégration du paquet et d'exemples à adapter pour de nouvelles études.
 
 #### **3.2.5 Documentation et licence**
 
@@ -238,7 +240,7 @@ Jusqu'ici, sndsTools a avancé grâce à l'engagement personnel de ses contribut
 #### **3.2.7 Démarches d'accès**
 
 * Développement et tests courants sur **données synthétiques** (aucun accès nécessaire).
-* Tests sur données réelles dans le cadre des **accès permanents des institutions partenaires** (Inria, ICM, CNRS, GHICL), sous la responsabilité de leurs responsables de traitement respectifs, et dans le cadre de projets autorisés (CASD pour le CREST).
+* Tests sur données réelles dans le cadre des **accès permanents des institutions partenaires** (Inria, ICM, CNRS, Insee, GHICL **[TODO Aymeric : confirmer l'accès permanent du GHICL]**), sous la responsabilité de leurs responsables de traitement respectifs, et dans le cadre de projets autorisés (CASD pour le CREST).
 * **Accès à la copie PDS** de la base principale pour valider le portage, à organiser avec la PDS (cf. 3.4).
 
 ### **3.3 Calendrier du projet**
