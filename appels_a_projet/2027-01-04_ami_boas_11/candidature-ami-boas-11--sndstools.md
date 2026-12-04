@@ -12,11 +12,11 @@
 * **Date de début** : à la signature de la convention (estimée mai 2027, la convention devant être signée sous 4 mois)
 * **Raison sociale du porteur (chef de file)** : Inria (Institut national de recherche en sciences et technologies du numérique), centre Inria de Saclay, équipe-projet Soda. Responsable scientifique : Judith Abécassis. Inria héberge les recrutements.
 * **Statut du chef de file** : organisme public (EPST)
-* **Coût total / montant demandé** : ≈ 99 000 € (cf. section 3.3.2)
+* **Coût total / montant demandé** : 98 000 € (cf. section 3.3.2)
 
 ### **Description synthétique du projet (10 lignes max.)**
 
-sndsTools est un paquet R open source qui simplifie et fiabilise l'extraction des données de la base principale du SNDS. L'utilisateur formule une requête « métier » (par exemple, les délivrances de quétiapine en 2023, les séjours MCO pour AVC, les ALD actives d'une cohorte). L'outil gère les jointures, les filtres qualité, les changements de schéma de tables du SNDS, tous documentés et référencés. Né d'un atelier d'utilisateurs au congrès EMOIS 2024, le projet a sorti quatre versions mineures entre février et septembre 2026 (v0.3.1). **Il est déjà utilisé** par l'équipe Aramis (Institut du Cerveau), la Drees, l'Insee et le centre de pharmaco-épidémiologie de l'AP-HP (Cephepi), et **il est installé sur le portail SNDS de la Cnam depuis novembre 2026** : tous les utilisateurs du portail y ont accès. Il compte une dizaine de contributeurs de code et plus de 85 tickets ouverts par des utilisateurs de l'Inria, de l'ICM, de l'AP-HM, de la Drees, de la Dares et de l'Insee. Le projet est porté par un consortium pluridisciplinaire : recherche en IA et statistique (Inria Soda, Aramis — Inria, Inserm, AP-HP, Institut du Cerveau —, CREST), économie de la santé (Dauphine-PSL, projet Easy-SNDS), hôpital (DIM et cardiologie du GHICL, Lille) et statistique publique (Insee). Le financement (15 mois) permettra de recruter, à l'Inria, un·e **product owner** et un·e **développeur·se** pour **passer d'un projet porté par des bénévoles à une communauté pérenne** : animation et maintenance du code, extension aux champs du SNDS non couverts, exécution identique sur le portail Cnam, la copie de la base principale qu'accueillera la PDS en 2027 et le CASD, version Python pour les utilisateurs de la PDS, et intégration d'algorithmes de ciblage validés (en lien avec le ReDSiam).
+sndsTools est un paquet R open source qui simplifie et fiabilise l'extraction des données de la base principale du SNDS. L'utilisateur formule une requête « métier » (par exemple, les délivrances de quétiapine en 2023, les séjours MCO pour AVC, les ALD actives d'une cohorte). L'outil gère les jointures, les filtres qualité, les changements de schéma de tables du SNDS, tous documentés et référencés. Né d'un atelier d'utilisateurs au congrès EMOIS 2024, le projet a sorti quatre versions mineures entre février et septembre 2026 (v0.3.1). **Il est déjà utilisé** par l'équipe Aramis (Institut du Cerveau), la Drees, l'Insee et le centre de pharmaco-épidémiologie de l'AP-HP (Cephepi), et **il est installé sur le portail SNDS de la Cnam depuis novembre 2026** : tous les utilisateurs du portail y ont accès. Il compte une dizaine de contributeurs de code et plus de 85 tickets ouverts par des utilisateurs de l'Inria, de l'ICM, de l'AP-HM, de la Drees, de la Dares et de l'Insee. Le projet est porté par un consortium pluridisciplinaire : recherche en IA et statistique (Inria Soda, Aramis — Inria, Inserm, AP-HP, Institut du Cerveau —, CREST), hôpital (DIM et cardiologie du GHICL, Lille) et statistique publique (Insee). Le financement (15 mois) permettra de recruter, à l'Inria, un·e **product owner** et un·e **développeur·se** pour **passer d'un projet porté par des bénévoles à une communauté pérenne** : animation et maintenance du code, extension aux champs du SNDS non couverts, exécution identique sur le portail Cnam, la copie de la base principale qu'accueillera la PDS en 2027 et le CASD, version Python pour les utilisateurs de la PDS, et intégration d'algorithmes de ciblage validés (en lien avec le ReDSiam).
 
 ***
 
@@ -77,7 +77,6 @@ L'Insee développe et promeut l'open source dans la statistique publique (SSP Cl
 | **MENET Aymeric** | Cardiologue rythmologue, MCU-PH | GHICL — Hôpital Saint Philibert (Lomme), Université Catholique de Lille (laboratoire ETHICS) | Cas d'usage clinique cardiologie, validation clinique des extractions | Rythmologie interventionnelle (ablation de la fibrillation atriale, resynchronisation cardiaque), IA et ECG en médecine générale, pédagogie médicale (Uness Cardiologie) |  |
 | **ROUSSELET Louis** | Médecin de santé publique, praticien hospitalier, responsable du DIM | GHICL — Département d'information médicale | Validation des fonctions PMSI, documentation des règles de codage et des filtres qualité | Information médicale et codage PMSI, santé publique (Université de Lille, Institut Pasteur de Lille), automatisation du codage |  |
 | **YOUSSFI Younès** | Chercheur affilié au CREST | CREST (ENSAE, IP Paris) | Méthodes statistiques, portage multi-plateformes (CASD), cas d'usage cardiovasculaire | Statistique bayésienne, séries temporelles de dossiers de santé, inférence causale, traitement massif du SNDS (thèse sur la prédiction de la mort subite avec l'Inserm U970, sur le CASD) |  |
-| **GODARD Mathilde** | Chargée de recherche CNRS, directrice adjointe de l'axe « Valeur » de l'ISNS | Université Paris Dauphine-PSL — LEDa / ISNS | Interface entre Easy-SNDS et sndsTools, besoins des sciences sociales et de l'économie de la santé | Microéconomie appliquée (santé, emploi, retraite), coordinatrice du projet Easy-SNDS (schéma relationnel simplifié et partagé du SNDS), responsable du cours « Big Data et santé » à Dauphine, co-organisatrice du séminaire Santé & Big Data |  |
 | **À recruter** | **Product owner** (profil « métier SNDS ») | Inria — Soda | Recueil et priorisation des besoins des utilisateurs, feuille de route, animation de la communauté (sprints, formations, comité de pilotage), documentation métier et tutoriels, lien avec le ReDSiam, la Cnam et la PDS | Expérience d'études sur la base principale du SNDS (épidémiologie, statistique), connaissance des utilisateurs, communication, gestion de projet open source | 0,5 ETP × 15 mois |
 | **À recruter** | **Développeur·se R** (ingénieur·e de recherche) | Inria — Soda | Développement des nouvelles fonctions, tests et intégration continue, portage multi-plateformes (Cnam, PDS, CASD), revue de code, accueil technique des nouveaux contributeurs | R (dplyr/dbplyr, tests, paquets), SQL, Spark/sparklyr appréciés, git/GitHub ; une connaissance du SNDS est un plus | 1 ETP × 15 mois |
 
@@ -96,9 +95,9 @@ La base principale du SNDS couvre 99 % de la population, soit environ 68 million
 * **Hétérogénéité des outils** : chaque équipe réécrit ses propres scripts d'extraction (SAS, SQL, R), rarement partagés ni réutilisables. Les solutions plus abouties sont monolithiques ou liées à une infrastructure (Scalpel).
 * **Manque de standardisation** : temps perdu, filtres qualité oubliés (par exemple les lignes de majoration en pharmacie ou les régularisations du DCIR), résultats difficiles à comparer d'une étude à l'autre.
 * **Barrière à l'entrée** pour les nouveaux utilisateurs (internes, doctorants, statisticiens), alors que l'accès s'élargit (accès permanent des organismes de recherche et des CHU, montée en charge de R confirmée par la Cnam).
-* **Fragmentation de l'écosystème** : Cnam, EPI-PHARE, Santé publique France, Drees, Dares, DSS, HAS, ARS, URC hospitalières, équipes Inria, Inserm, CNRS, CLCC, Irdes, économistes… avec très peu d'outillage partagé entre eux.
+* **Fragmentation de l'écosystème** : Cnam, EPI-PHARE, Santé publique France, Drees, Dares, DSS, HAS, ARS, URC hospitalières, équipes Inria, Inserm, CNRS, CLCC, Irdes, autres économistes… avec très peu d'outillage partagé entre eux.
 
-**Contexte propre à l'édition 11** : la PDS accueillera en 2027 une **copie de la base principale du SNDS**. Les usages vont s'intensifier et se répartir entre plusieurs environnements techniques : portail Cnam (Oracle/SAS/R), plateforme PDS, CASD. **Un même code d'extraction doit pouvoir tourner partout.** C'est précisément ce que permet l'architecture de sndsTools (cf. 3.1.2).
+**Contexte propre à l'édition 11** : la PDS accueillera en 2027 une **copie de la base principale du SNDS**. Les usages vont s'intensifier et se répartir entre plusieurs environnements techniques : portail Cnam (Oracle/SAS/R), plateforme PDS, CASD. **Un même code d'extraction doit pouvoir tourner partout.** C'est précisément ce que permet l'architecture de sndsTools (cf. 3.1.3).
 
 **Bénéfices attendus** :
 
@@ -112,6 +111,8 @@ La base principale du SNDS couvre 99 % de la population, soit environ 68 million
 
 **Principe** : l'utilisateur appelle une fonction par « entrée métier » (médicaments, consultations, séjours, ALD, décès…) avec des paramètres explicites (période, codes ATC/CIP13/CIM-10, liste de bénéficiaires éventuelle). L'outil construit la requête, applique les filtres qualité documentés et renvoie une table au format standardisé.
 
+**Architecture en deux couches** : sndsTools se concentre sur la **primo-extraction**. À partir des tables brutes du SNDS, chaque fonction produit une table proche d'une table d'événements de soins (bénéficiaire, date, type d'événement, codes). L'utilisateur n'appelle que les fonctions dont il a besoin, sans devoir construire toute une base. Au-dessus, chaque champ disciplinaire peut brancher son propre **schéma pivot**, adapté à ses questions de recherche : schéma simplifié pour les sciences humaines et sociales (Easy-SNDS), cohortes ou séquences de soins pour l'épidémiologie et l'apprentissage statistique, jointure de vecteurs pré-calculés d'événements de soins (projet snds2table), etc. sndsTools ne fait volontairement pas ce choix de schéma, qui dépend de chaque discipline.
+
 **État actuel (v0.3.1, septembre 2026)** :
 
 * **Un outil déjà en usage** : sndsTools est utilisé pour des extractions et des études par l'équipe Aramis (Institut du Cerveau), la Drees, l'Insee et le centre de pharmaco-épidémiologie de l'AP-HP (Cephepi). **Depuis novembre 2026, il est installé sur le portail SNDS de la Cnam**, donc disponible pour tous les utilisateurs du portail, sans installation de leur part.
@@ -124,19 +125,20 @@ La base principale du SNDS couvre 99 % de la population, soit environ 68 million
   * Causes médicales de décès.
   * Indemnités journalières et listes de codes d'indicateurs.
   * Gestion des identifiants bénéficiaires (`BEN_IDT_ANO` / `BEN_NIR_PSA`, rang de gémellité).
-* **Données synthétiques** : connexion DuckDB à une base synthétique du SNDS, construite à partir des données synthétiques publiées par la PDS. Elle permet de développer, tester et suivre les tutoriels **hors du portail**.
-* **Documentation** : site pkgdown (référence des fonctions, guide de contribution, gouvernance), tutoriel complet sur un cas d'usage AVC, benchmarks (dplyr contre SQL brut, sndsTools contre R « à la main ») montrant l'absence de perte de performance.
-* **Qualité logicielle** : tests unitaires, intégration continue, linter, versions sémantiques (v0.1.2 en février 2026, v0.2.2 en juin 2026, v0.3.0 et v0.3.1 en septembre 2026).
 
-**Architecture multi-plateformes** : les requêtes sont écrites avec `dplyr`/`dbplyr`, qui traduit le même code R vers différents moteurs SQL. sndsTools tourne déjà sur Oracle (portail Cnam) et DuckDB (données synthétiques). Le projet vise à le rendre exécutable **sans modification sur la copie de la base principale hébergée par la PDS (Spark, via `sparklyr`, ou Parquet/DuckDB selon l'environnement retenu)** et sur le CASD.
+* **Données synthétiques** : connexion DuckDB à une base synthétique du SNDS, construite à partir des données synthétiques publiées par la PDS. Elle permet de développer, tester et suivre les tutoriels **hors du portail**.
+
+* **Documentation** : site pkgdown (référence des fonctions, guide de contribution, gouvernance), tutoriel complet sur un cas d'usage AVC, benchmarks (dplyr contre SQL brut, sndsTools contre R « à la main ») montrant l'absence de perte de performance.
+
+* **Qualité logicielle** : tests unitaires, intégration continue, linter, versions sémantiques (v0.1.2 en février 2026, v0.2.2 en juin 2026, v0.3.0 et v0.3.1 en septembre 2026).
 
 #### **3.1.3 Caractère innovant et positionnement par rapport à l'état de l'art**
 
-Le tableau comparatif des projets similaires figure en annexe. Parmi eux, **seuls deux sont maintenus activement : Outils_SNDS (Drugs-Safe-R, Bordeaux) et Easy-SNDS (Dauphine-PSL, partenaire du projet)**. Tous deux sont écrits en SAS et liés au portail de la Cnam. Les autres (combicancer, pysnds, cartographie des pathologies en R, sndskit, Scalpel) n'ont plus été mis à jour depuis 2020 à 2026. sndsTools se positionne ainsi :
+Le tableau comparatif des projets similaires figure en annexe. Parmi eux, **seuls deux sont maintenus activement : Outils_SNDS (Drugs-Safe-R, Bordeaux) et Easy-SNDS (Dauphine-PSL, en contact avec le projet)**. Tous deux sont écrits en SAS et liés au portail de la Cnam. Les autres (combicancer, pysnds, cartographie des pathologies en R, sndskit, Scalpel) n'ont plus été mis à jour depuis 2020 à 2026. sndsTools se positionne ainsi :
 
 **Apport technique**
 
-* **Indépendant du moteur de base de données** : les requêtes sont écrites avec `dplyr`/`dbplyr`. Le même code s'exécute en l'état sur Oracle (portail Cnam), sur DuckDB (y compris directement sur des fichiers Parquet ou CSV) et sur Spark. Les autres outils sont chacun liés à un seul moteur : Oracle/SAS pour Outils_SNDS et Easy-SNDS, Spark pour combicancer, pysnds et Scalpel. Si le schéma des données est identique,il est donc immédiat de porter sndsTools d'un environnement d'exécution à un autre (portail CNAM vers PDS par exemple).
+* **Indépendant du moteur de base de données** : les requêtes sont écrites avec `dplyr`/`dbplyr`. Le même code s'exécute en l'état sur Oracle (portail Cnam), sur DuckDB (y compris directement sur des fichiers Parquet ou CSV) et sur Spark. Les autres outils sont chacun liés à un seul moteur : Oracle/SAS pour Outils_SNDS et Easy-SNDS, Spark pour combicancer, pysnds et Scalpel. Si le schéma des données est identique, il est donc immédiat de porter sndsTools d'un environnement d'exécution à un autre, par exemple du portail Cnam vers la copie de la base principale hébergée par la PDS (Spark via `sparklyr`, ou Parquet/DuckDB selon l'environnement retenu) ou vers le CASD.
 
 * **R, un langage moderne et généraliste**, en forte progression sur le portail de la Cnam, qui couvre toute la chaîne d'une étude : extraction, analyse statistique, visualisation, rapport.
 
@@ -144,43 +146,34 @@ Le tableau comparatif des projets similaires figure en annexe. Parmi eux, **seul
 
 * **Déjà installé comme paquet R sur le portail de la Cnam** (depuis novembre 2026) : les utilisateurs importent les fonctions directement, au lieu de copier et adapter des scripts.
 
-* **Qualité logicielle** : tests unitaires sur données synthétiques, intégration continue, versions publiées régulièrement.
+* **Qualité logicielle** : un paquet testé et versionné selon les standards du développement logiciel (détails en 3.1.2, état actuel).
 
 **Autres éléments de positionnement**
 
 * **Un projet communautaire avant tout** : sndsTools applique au code d'extraction la démarche de la documentation collaborative du SNDS (site documentaire, forum d'entraide). Le projet a un seul dépôt, une revue par les pairs systématique, des décisions tracées dans des tickets publics et une gouvernance écrite et ouverte. Ses contributeurs viennent de six institutions.
 
-* **Un effort de documentation et de tutoriels sans équivalent** parmi les projets similaires : référence de chaque fonction, tutoriel complet sur un cas d'usage, guide de contribution. Chaque filtre qualité renvoie à ses sources primaires (documentation Cnam, site documentaire de la PDS, publications).
+* **Un effort de documentation et de tutoriels sans équivalent** parmi les projets similaires, où chaque filtre qualité renvoie à ses sources primaires (détails en 3.1.2, état actuel).
 
 * **Un outil unifié plutôt qu'un outil par question** : les algorithmes de la bibliothèque BOAS sont chacun spécifiques à une pathologie ou à une question, avec leur propre code d'extraction. sndsTools peut leur servir de socle commun et accueillir les **algorithmes de ciblage validés** (ReDSiam, cartographie des pathologies) sous forme de fonctions réutilisables.
 
-* **Complémentarité avec Easy-SNDS** : sndsTools ne fait pas le choix d'un schéma relationnel, car un tel choix dépend du champ disciplinaire et des questions de recherche. Easy-SNDS fait un choix de schéma adapté aux sciences humaines et sociales. Les deux projets sont en contact, et sndsTools vise à s'interfacer en amont d'Easy-SNDS : il implémentera les extractions d'information nécessaires à la construction de leur schéma.
+* **Complémentarité avec Easy-SNDS** : dans l'architecture en deux couches (cf. 3.1.2), Easy-SNDS est un schéma pivot adapté aux sciences humaines et sociales, qui se branche au-dessus des extractions de sndsTools. Les deux projets sont en contact, et sndsTools implémentera les extractions d'information nécessaires à la construction de leur schéma.
 * **Réutilisation d'Outils_SNDS** : les règles métier des macros SAS de Drugs-Safe-R sont une source à porter en R (contact établi).
 
 ### **3.2 Présentation de la démarche**
 
 #### **3.2.1 Axe central : structurer et faire grandir la communauté**
 
-Jusqu'ici, sndsTools a avancé grâce à l'engagement personnel de ses contributeurs. Le binôme recruté répartit les rôles ainsi : le **product owner** porte la voix des utilisateurs et anime la communauté ; le **développeur** garantit la qualité technique et rend la contribution facile. Les ateliers ont démontré que la demande existe. **Lors des Journées de l'open source (Insee, SSP Hub, 16 juin 2026), un atelier de quelques heures a produit 10 pull requests et 13 tickets, par 6 contributeurs de la Drees, de la Dares et de l'Inria.** Le projet a besoin d'un appui pour transformer ces élans ponctuels en une communauté durable.
+Jusqu'ici, sndsTools a avancé grâce à l'engagement personnel de ses contributeurs. Les ateliers ont démontré que la demande existe. **Lors des Journées de l'open source (Insee, SSP Hub, 16 juin 2026), un atelier de quelques heures a produit 10 pull requests et 13 tickets, par 6 contributeurs de la Drees, de la Dares et de l'Inria.** Le projet a besoin d'un appui pour transformer ces élans ponctuels en une communauté durable.
 
-**Historique de la communauté** :
-
-* **Avril 2024** : atelier R-SNDS au congrès EMOIS, qui formalise le besoin.
-* **Juin 2024** : création du dépôt GitHub.
-* **Avril 2025** : candidature à la vague 8 de l'AMI BOAS, portée par la HAS.
-* **Janvier 2026** : présentation au meetup SNDS de l'Institut du Cerveau.
-* **Juin 2026** : présentation à la Drees (4 juin) et atelier aux Journées de l'open source de l'Insee (16 juin).
-* **Février à septembre 2026** : quatre versions publiées.
-* **Novembre 2026** : installation de sndsTools sur le portail SNDS de la Cnam.
-* **Mars 2027 (prévu)** : atelier sndsTools au congrès EMOIS 2027 (1h30).
+**Historique** : le projet est né d'un atelier d'utilisateurs au congrès EMOIS en avril 2024. Il s'est accéléré en 2026, avec quatre versions publiées, l'atelier des Journées de l'open source de l'Insee en juin et l'installation sur le portail SNDS de la Cnam en novembre. La chronologie détaillée figure en annexe.
 
 **Indicateurs actuels** : environ 10 contributeurs de code, plus de 85 tickets et 45 pull requests, 6 institutions représentées parmi les contributeurs, 4 équipes utilisatrices (Aramis, Drees, Insee, Cephepi AP-HP), installation sur le portail Cnam.
 
 **Actions prévues** :
 
 1. **Accueil des nouveaux contributeurs** : tickets étiquetés « bonne première contribution », mentorat en binôme pour une première pull request, guide de contribution enrichi (vidéo, pas-à-pas), environnement de développement prêt à l'emploi grâce aux données synthétiques.
-2. **Sprints de développement** : 4 sprints d'une journée par an, en présentiel tournant (Paris, Lille) et en hybride, dont un adossé à EMOIS. Chaque sprint vise un champ précis : HAD, CCAM, biologie, etc.
-3. **Formations** : 2 sessions par an « prise en main de sndsTools », ouvertes et enregistrées, avec des supports réutilisables par les institutions (Cnam, URC, écoles doctorales). Les supports s'appuient sur la base synthétique et peuvent donc servir sans habilitation SNDS.
+2. **Sprints de développement** : 4 sprints d'une journée sur la durée du projet, en présentiel tournant (Paris, Lille) et en hybride, dont un adossé à EMOIS. Chaque sprint vise un champ précis : HAD, CCAM, biologie, etc.
+3. **Formations** : 2 sessions « prise en main de sndsTools » sur la durée du projet, ouvertes et enregistrées, avec des supports réutilisables par les institutions (Cnam, URC, écoles doctorales). Les supports s'appuient sur la base synthétique et peuvent donc servir sans habilitation SNDS.
 4. **Canaux d'échange** : liste de diffusion (sndstools@inria.fr), tickets GitHub, catégorie dédiée sur le forum d'entraide de la PDS, point mensuel ouvert en visio.
 5. **Gouvernance élargie** : évolution de la gouvernance actuelle (contributeurs et contributeurs principaux) vers un **comité de pilotage** réunissant un représentant de chaque partenaire, avec des postes ouverts aux nouvelles institutions. Feuille de route publique, revue tous les six mois.
 6. **Articulation avec les autres initiatives** : ateliers de travail avec Easy-SNDS (extractions nécessaires à leur schéma) et Drugs-Safe-R pour harmoniser les conventions (noms de variables de sortie, format d'événements de soins) et éviter de dupliquer le travail.
@@ -203,7 +196,7 @@ Jusqu'ici, sndsTools a avancé grâce à l'engagement personnel de ses contribut
 * **Qualité des données** : gestion des régularisations et des déconditionnements dans le DCIR, filtres qualité référencés un à un, déduplication des séjours et des identifiants.
 * **Ciblage de populations** : premières fonctions de repérage de pathologies, s'appuyant sur la cartographie des pathologies de la Cnam et les algorithmes ReDSiam, avec documentation de leur performance publiée.
 * **Multi-plateformes** : tests automatisés sur de nouveaux moteurs (Spark), portage sur la copie PDS de la base principale.
-* **Portage en Python** : version Python du paquet, avec la même API (fonctions, paramètres, sorties), pour les utilisateurs de la plateforme de la PDS. Les tests sur données synthétiques sont partagés entre les deux versions pour garantir des résultats identiques.
+* **Portage en Python** : version Python du paquet pour les utilisateurs de la plateforme de la PDS (cf. 3.1.3). Les tests sur données synthétiques sont partagés entre les deux versions pour garantir des résultats identiques.
 * **Transparence** : option d'affichage de la requête SQL générée, pour faciliter la migration des utilisateurs de SAS et renforcer la confiance dans l'outil.
 * **Mises à jour sur le portail Cnam** : le paquet y est installé depuis novembre 2026. Il s'agit maintenant d'organiser avec la Cnam un processus régulier de mise à jour, pour que chaque nouvelle version soit disponible rapidement pour tous les utilisateurs du portail.
 
@@ -221,14 +214,13 @@ Jusqu'ici, sndsTools a avancé grâce à l'engagement personnel de ses contribut
 2. **AVC et trajectoires de soins (Inria Soda)** : constitution de cohortes AVC, puis extraction standardisée des séquences de soins en amont des modèles de trajectoires.
 3. **Cardiologie (GHICL)** : repérage de la fibrillation atriale (ALD, diagnostics et actes hospitaliers d'ablation ou de cardioversion, traitements), en portant dans sndsTools l'algorithme SAS existant du GHICL.
 4. **Mort subite et risque cardiovasculaire (CREST)** : étude cas-témoins sur 10 ans d'historique, portage sur le CASD.
-5. **Économie de la santé (Dauphine)** : extractions nécessaires à la construction du schéma simplifié Easy-SNDS, pour les chercheurs en sciences sociales.
-6. **Statistique publique (Insee, avec la Drees)** : déterminants de la hausse de long terme des indemnités journalières (recours aux arrêts, traitements psychotropes chroniques, entreprise employeuse) ; effet de l'exposition aux produits phytosanitaires sur la santé des ménages agricoles (ALD, séjours hospitaliers, causes de décès), en premier lieu sur la santé des nouveau-nés.
+5. **Statistique publique (Insee, avec la Drees)** : déterminants de la hausse de long terme des indemnités journalières (recours aux arrêts, traitements psychotropes chroniques, entreprise employeuse) ; effet de l'exposition aux produits phytosanitaires sur la santé des ménages agricoles (ALD, séjours hospitaliers, causes de décès), en premier lieu sur la santé des nouveau-nés.
 
-**Objectif fédérateur** : à la fin du projet, chacun de ces six cas d'usage, issus de disciplines variées (neurologie, cardiologie, épidémiologie, statistique, économie), doit pouvoir construire sa base d'étude préparatoire avec un script qui n'utilise que des briques de sndsTools. Ces scripts, publiés dans la documentation, serviront à la fois de tests d'intégration du paquet et d'exemples à adapter pour de nouvelles études.
+**Objectif fédérateur** : à la fin du projet, chacun de ces cinq cas d'usage, issus de disciplines variées (neurologie, cardiologie, épidémiologie, statistique, économie), doit pouvoir construire sa base d'étude préparatoire avec un script qui n'utilise que des briques de sndsTools. Ces scripts, publiés dans la documentation, serviront à la fois de tests d'intégration du paquet et d'exemples à adapter pour de nouvelles études.
 
 #### **3.2.5 Documentation et licence**
 
-* Documentation en ligne : https://sndstoolers.github.io/sndsTools/. Elle comprend des vignettes orientées usage, une référence générée par roxygen2 et des tutoriels.
+* Documentation en ligne : https://sndstoolers.github.io/sndsTools/ (contenu détaillé en 3.1.2, état actuel).
 * **Licence** : le paquet est aujourd'hui sous **EUPL v1.2**. Le cahier des charges de l'édition 11 exige une **licence permissive (MIT ou Apache 2.0)**. **Le projet s'engage à passer sous licence MIT** (ou Apache 2.0) avec l'accord de tous les contributeurs (une dizaine de personnes identifiées).
 * Miroir du dépôt GitHub vers le GitLab BOAS de la PDS et référencement dans la bibliothèque BOAS.
 
@@ -341,6 +333,17 @@ Engagement à la communication conjointe avec la PDS : oui. Fiche projet grand p
 | Cartographie des pathologies en R | Cnam | https://gitlab.com/healthdatahub/boas/cnam/cartographie-des-pathologies/ | non (dernier commit le 31/03/2025) | R | Portail Cnam (rfcommun) | Victor Bret |
 | sndskit | Epiconcept (société logicielle) | https://github.com/Epiconcept-Paris/sndskit | non (dernier commit le 30/09/2024) | Python (pandas) | Aucun (fichiers plats, plateforme HDH) | |
 | Scalpel | Cnam, École polytechnique | https://github.com/X-DataInitiative/SCALPEL-Flattening | non (dernier commit le 10/09/2020) | Scala | Spark (Parquet) | |
+
+## **Annexe : historique de la communauté**
+
+* **Avril 2024** : atelier R-SNDS au congrès EMOIS, qui formalise le besoin.
+* **Juin 2024** : création du dépôt GitHub.
+* **Avril 2025** : candidature à la vague 8 de l'AMI BOAS, portée par la HAS.
+* **Janvier 2026** : présentation au meetup SNDS de l'Institut du Cerveau.
+* **Juin 2026** : présentation à la Drees (4 juin) et atelier aux Journées de l'open source de l'Insee (16 juin).
+* **Février à septembre 2026** : quatre versions publiées.
+* **Novembre 2026** : installation de sndsTools sur le portail SNDS de la Cnam.
+* **Mars 2027 (prévu)** : atelier sndsTools au congrès EMOIS 2027 (1h30).
 
 ## **Annexe : références**
 
